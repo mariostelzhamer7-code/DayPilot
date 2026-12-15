@@ -4,7 +4,7 @@ Auftraggeber: MS · Repository: mariostelzhamer7-code/DayPilot · Created by MS
 Entwicklung erfolgt direkt mit ChatGPT im Chat und über GitHub; Codex wird nicht verwendet.
 
 ## Freigabestatus
-Nur Vorbereitung und Dokumentation sind aktuell freigegeben. Noch keinen App-Code erzeugen und keinen Build starten. Dieser Auftrag ist kein Startsignal für die Programmierung.
+MS hat Version 1.0 freigegeben. Die erste PWA liegt unter docs/. Weitere Funktionen und Versionen nach Freigabe. Keine Sichtbarkeitsänderung oder kostenpflichtige Veröffentlichung ohne Zustimmung.
 
 ## Auftrag jetzt (Planungsphase)
 1. Lies README.md, PFLICHTENHEFT.md, TECHNIK.md und AGENTS.md vollständig.
@@ -18,3 +18,6 @@ Native SwiftUI-iPad-App auf Basis des genehmigten Pflichtenhefts entwickeln. Ein
 
 ## Erwartete Ergebnisse
 Nach Freigabe: nachvollziehbarer Quellcode, passende Projektstruktur, Ressourcen, Tests, Installations-/Build-Anleitung, Versionshistorie, dokumentierte Einschränkungen. Vor Freigabe: ausschließlich Planung und Dokumentation.
+
+## Entwicklungsstand 1.0 (15.12.2026)
+MS hat die Entwicklung der Version 1.0 und einen Homescreen-Installationslink freigegeben. Für den gewünschten Ablauf wie bei Ferienhaus Marianne wird zunächst eine responsive Progressive Web App (PWA) ohne Codex bereitgestellt. Die frühere native SwiftUI-Architektur bleibt ein möglicher späterer Weg und ist für diese PWA nicht die aktuelle Implementierung. Weitergehende Versionsentscheidungen bleiben offen. Keine kostenpflichtigen Dienste oder Änderung der Repository-Sichtbarkeit ohne gesonderte Freigabe.
