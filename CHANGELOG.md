@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 1.2 – 15.12.2026
+- Jährliche Wiederholung mit Erledigt-Status je Datum, Serienbearbeitung. 29. Februar nur in Schaltjahren.
+- Lokaler ICS-Import einfacher jährlich wiederkehrender ganztägiger Termine und VCF-Geburtstage; Vorschau und Duplikatschutz. Komplexe Regeln, zeitgebundene Termine und nicht unterstützte Karten übersprungen. Keine Live-Synchronisation.
+- Kategorien bearbeiten/löschen ohne Eintragsverlust; PDF-Datei für Tag, Woche und Monat erzeugen und öffnen/speichern/teilen.
+
 ## 1.1 – 15.12.2026
 - Vereinfachte Navigation und kürzere Texte; Tagesplan zuerst, Zusatzfunktionen unter Mehr.
 - Arbeitszeiten mit Datum, Wochentagen, Beginn/Ende, Pausen, einmalig/täglich/wöchentlich/zweiwöchentlich, optionalem Enddatum und Nachtschichten. Einzelne Schichten auslassen oder Serie bearbeiten/löschen.

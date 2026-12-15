@@ -1,9 +1,10 @@
-# DayPilot – Version 1.1
+# DayPilot – Version 1.2
 **Dein Tag. Dein Kurs.** · Created by MS
 
 Persönlicher deutschsprachiger Tagesplaner für Apple iPad. Erste Testversion als installierbare PWA im Ordner [docs/](docs/). Keine Codex-Nutzung.
 
 ## Enthalten
+Jährliche Wiederholung, lokaler Import einfacher jährlich wiederkehrender ganztägiger ICS-Termine und VCF-Geburtstage mit Duplikatschutz. Keine Live-Synchronisierung. Kategorien umbenennen, Farbe ändern und löschen ohne Eintragsverlust. PDF für Tages-, Wochen- oder Monatsplan lokal erzeugen, öffnen, speichern und auf kompatiblen Geräten teilen.
 Neue kompakte Navigation Heute, Kalender, Aufgaben, Arbeit und Mehr. Arbeitszeiten: einmalig, täglich, wöchentlich oder zweiwöchentlich, Wochentage, Beginn/Ende, Pausen, Start-/Enddatum, Nachtschichten, einzelne Tage auslassen, Wochenübersicht mit geplanten Nettostunden. Arbeit erscheint im Tagesplan/Kalender und blockiert freie Zeiten. Keine Ist-Zeiterfassung. 
 Ersteinrichtung mit Name und frei einstellbarem Wetterort; Dashboard mit Live-Uhr, Fortschritt, nächstem Termin und Wetter; Tagesplan, flexible Aufgaben/Termine, Kategorien/Farben/Prioritäten, ganztägige Aufgaben, Schnellablage, Kalender Tag/Woche/Monat/Jahr, ISO-Kalenderwochen, freie Zeitfenster, Projektgrundfunktionen, einfache Ziele und einzelne Routine-Einträge, Notizen, Suche, Duplizieren, Rückgängig, Papierkorb, lokale Speicherung, JSON-Sicherung/-Wiederherstellung, Druck/PDF über Browser, Dunkel/Hell/System. Wetter basiert auf dem Marianne-Modul MET Norway + GeoSphere Austria, Ortsauflösung über Open-Meteo. Keine GPS-Pflicht. Service Worker für Offline-App nach erfolgreichem Erstaufruf.
 
