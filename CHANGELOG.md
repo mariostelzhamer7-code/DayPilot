@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 1.1 – 15.12.2026
+- Vereinfachte Navigation und kürzere Texte; Tagesplan zuerst, Zusatzfunktionen unter Mehr.
+- Arbeitszeiten mit Datum, Wochentagen, Beginn/Ende, Pausen, einmalig/täglich/wöchentlich/zweiwöchentlich, optionalem Enddatum und Nachtschichten. Einzelne Schichten auslassen oder Serie bearbeiten/löschen.
+- Wochenübersicht mit geplanten Nettostunden, Arbeitszeiten in Tagesplan/Kalender und freien Zeitfenstern. Bestehende Daten und Backup-Format bleiben kompatibel.
+
 ## 1.0.4 – 15.12.2026
 - Hell/Dunkel/System direkt bei Auswahl anwenden und lokal speichern, unabhängig vom Speichern der restlichen Einstellungen.
 - Systemmodus reagiert auf Änderungen der Geräte-Erscheinung; Browser-Themenfarbe wird aktualisiert.
