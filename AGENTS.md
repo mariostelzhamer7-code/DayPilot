@@ -1,12 +1,15 @@
-# Verbindliche Arbeitsanweisungen für Codex und andere Entwicklungsagenten
+# Verbindliche Arbeitsanweisungen für ChatGPT bei der direkten Entwicklung
 
 Projekt: DayPilot – Dein Tag. Dein Kurs. · Created by MS
+
+## Entwicklungsweg
+Direkte Zusammenarbeit mit MS in ChatGPT und über GitHub, ohne Codex. Keine Weitergabe an Codex oder Voraussetzung einer Codex-Umgebung.
 
 ## Aktueller Status: Konzeptphase
 MS hat bisher ausschließlich die Erstellung der Projektdokumentation freigegeben. **Keine Programmierung, kein Build, keine Tests mit Build, keine CI-Workflows oder Veröffentlichung**, solange MS nicht ausdrücklich die jeweilige Entwicklungsphase freigibt. Schreibzugriff auf das Repository ist keine automatische Entwicklungsfreigabe.
 
 ## Vor jeder Arbeit
-- README.md, PFLICHTENHEFT.md, TECHNIK.md, CODEX_AUFTRAG.md und CHANGELOG.md lesen.
+- README.md, PFLICHTENHEFT.md, TECHNIK.md, ENTWICKLUNGSAUFTRAG.md und CHANGELOG.md lesen.
 - Repository-Status und existierende Dateien prüfen; keine fremden Änderungen überschreiben.
 - Bestätigte Anforderungen einhalten, Vorschläge und offene Entscheidungen nicht als entschieden behandeln. Keine Funktionen stillschweigend entfernen oder hinzufügen.
 - Original-Logo verwenden, sobald es vorliegt. Keine eigenmächtige Neuerstellung. Wettermodul Ferienhaus Marianne erst anhand des tatsächlichen Codes prüfen.
