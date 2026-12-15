@@ -1,5 +1,11 @@
 # Änderungsprotokoll
 
+## 1.0.2 – 15.12.2026
+- Neues von MS freigegebenes, modernes Kalender-Navigationslogo in Dunkelblau, Weiß und Türkis ersetzt Bergsee-Motiv.
+- Aus dem freigegebenen Bild abgeleitete, auf vier Farben reduzierte PNG-Symbole in 192 und 512 Pixeln; Schriftzug separat in der Oberfläche.
+- Willkommensseite, Hauptmenü, Apple-Touch-Icon, Manifest und Offline-Cache aktualisiert. Nutzerdaten und Funktionen unverändert.
+- Prüfsummen, JavaScript-Syntax und Manifest geprüft; iPad-Praxistest und Live-Deployment-Bestätigung noch offen.
+
 ## 1.0.1 – 15.12.2026 (Logo-Update)
 - Freigegebenes Logo aus dem ursprünglichen Bild als verkleinerte, komprimierte 192×192-JPEG-Datei eingebunden: Willkommensseite, Menü, Manifest und Apple-Touch-Icon.
 - Offline-Cache und Asset-Versionen aktualisiert; lokale Daten unverändert.
