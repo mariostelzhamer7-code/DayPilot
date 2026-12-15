@@ -1,28 +1,24 @@
-# DayPilot
-**Dein Tag. Dein Kurs.**
+# DayPilot – Version 1.0
+**Dein Tag. Dein Kurs.** · Created by MS
 
-Persönlicher deutschsprachiger Tagesplaner für Apple iPad. **Created by MS**
+Persönlicher deutschsprachiger Tagesplaner für Apple iPad. Erste Testversion als installierbare PWA im Ordner [docs/](docs/). Keine Codex-Nutzung.
 
-## Projektstatus
-Konzeptphase – keine App-Version veröffentlicht, keine Programmierung und kein Build freigegeben. Privates Repository. Ziel: viele Funktionen, einfache und übersichtliche Bedienung, persönliche Ersteinrichtung mit Name und manuell einstellbarem Wetterstandort, Hoch- und Querformat, lokaler Offline-Kern.
+## Enthalten
+Ersteinrichtung mit Name und frei einstellbarem Wetterort; Dashboard mit Live-Uhr, Fortschritt, nächstem Termin und Wetter; Tagesplan, flexible Aufgaben/Termine, Kategorien/Farben/Prioritäten, ganztägige Aufgaben, Schnellablage, Kalender Tag/Woche/Monat/Jahr, ISO-Kalenderwochen, freie Zeitfenster, Projektgrundfunktionen, einfache Ziele und einzelne Routine-Einträge, Notizen, Suche, Duplizieren, Rückgängig, Papierkorb, lokale Speicherung, JSON-Sicherung/-Wiederherstellung, Druck/PDF über Browser, Dunkel/Hell/System. Wetter basiert auf dem Marianne-Modul MET Norway + GeoSphere Austria, Ortsauflösung über Open-Meteo. Keine GPS-Pflicht. Service Worker für Offline-App nach erfolgreichem Erstaufruf.
+
+## Noch offen
+Öffentliche HTTPS-Bereitstellung (GitHub Pages), Original-Logo, Safari-/iPad-Praxistest, Live-Wettertest, erweiterte Funktionen des Pflichtenhefts (insbesondere Wiederholungen, vollständiger Routine-Tracker, Arbeitszeit, Statistiken, Assistent, Vorlagen, Einkaufslisten, Ereignisse/Feiertage, Anhänge, Abwesenheiten, Erinnerungen, ICS und native Apple-Integrationen). SVG-Ersatzicon ist vorläufig, Original nicht übertragen. Lokale Daten sind nicht automatisch auf anderen Geräten verfügbar und können durch Löschen von Website-Daten verloren gehen; Sicherung exportieren.
+
+## Installation
+GitHub Pages: Settings → Pages → Deploy from a branch → main → /docs → Save. Private Repositories benötigen für Pages einen passenden bezahlten GitHub-Plan; kostenlose öffentliche Veröffentlichung nur nach ausdrücklicher Freigabe. Standard-Zieladresse nach erfolgreichem Deployment: https://mariostelzhamer7-code.github.io/DayPilot/ (noch nicht bestätigt). In Safari auf dem iPad öffnen → Teilen → Zum Home-Bildschirm → Hinzufügen. Keine native IPA-Datei.
 
 ## Dokumentation
-| Datei | Inhalt |
-|---|---|
-| [PFLICHTENHEFT.md](PFLICHTENHEFT.md) | Vollständiges Funktionskonzept einschließlich aller bestätigten Erweiterungen |
-| [TECHNIK.md](TECHNIK.md) | Architekturvorschläge, offene Entscheidungen, Etappen und Abnahmetests |
-| [AGENTS.md](AGENTS.md) | Verbindliche Arbeitsregeln für die direkte Entwicklung mit ChatGPT |
-| [ENTWICKLUNGSAUFTRAG.md](ENTWICKLUNGSAUFTRAG.md) | Vorbereiteter Entwicklungsauftrag mit Freigabegrenzen |
-| [CHANGELOG.md](CHANGELOG.md) | Änderungsprotokoll |
-| [Assets/](Assets/) | Ressourcen; Original-Logo muss noch hochgeladen werden |
+- [PFLICHTENHEFT.md](PFLICHTENHEFT.md)
+- [TECHNIK.md](TECHNIK.md)
+- [AGENTS.md](AGENTS.md)
+- [ENTWICKLUNGSAUFTRAG.md](ENTWICKLUNGSAUFTRAG.md)
+- [CHANGELOG.md](CHANGELOG.md)
+- [Assets/](Assets/)
 
-## Design
-Mitternachtsblau, Cyan, Weiß. Freigegebenes Logo: Bergsee, Sonnenaufgang und leuchtender Kompass. Originaldatei unter Assets/DayPilot-Logo.png vorgesehen; noch nicht im Repository. Keine Ersatzgrafik verwenden.
-
-## Entwicklungsablauf
-Entwicklung direkt gemeinsam mit ChatGPT in diesem Chat und über GitHub, ohne Codex. MS gibt Programmierung und Builds ausdrücklich frei. GitHub dient als Quellcode- und Versionsverwaltung.
-
-## Nächste Schritte
-Original-Logo hochladen, Ziel-iPads und Mindest-iPadOS, Toolchain/Installation, Wetterimplementierung der Ferienhaus Marianne App sowie Umfang von Version 1.0 klären. Entwicklungsfreigabe durch MS abwarten.
-
-Keine externe KI, bezahlten Dienste oder Veröffentlichung ohne ausdrückliche Freigabe.
+## Prüfung
+JavaScript-Syntax aller drei Skripte und Manifest-JSON geprüft. 12 Logiktests mit simuliertem DOM/Storage erfolgreich; kein echter Browser- oder iPad-Test. Keine Veröffentlichung bestätigt.
