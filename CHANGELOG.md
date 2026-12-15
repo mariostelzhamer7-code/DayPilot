@@ -1,5 +1,16 @@
 # Änderungsprotokoll
 
+## 1.0 – 15.12.2026 (erste PWA-Testversion, noch nicht live)
+- Entwicklung direkt mit ChatGPT und GitHub ohne Codex.
+- Responsive Web-App in docs/, Manifest und Service Worker.
+- Lokale Ersteinrichtung, Dashboard, Wetterstandort, Tagesplan, Kalender, Aufgaben, einfache Projekte/Ziele/Routine-Einträge, Notizen, Suche, Sicherung und Papierkorb.
+- Wetteradapter auf Basis von Ferienhaus Marianne (MET Norway, GeoSphere Austria) plus Ortsauflösung.
+- Syntaxprüfung und 12 Logiktests mit simuliertem DOM/Storage erfolgreich. Reale iPad-/Wetter-/Offline-Tests ausstehend.
+- Vorläufiges SVG-Icon; freigegebenes Originalbild noch nicht im Repo.
+- Veröffentlichung blockiert, bis Pages-Option geklärt/aktiviert wird; kein Wechsel zu Public ohne MS.
+- Weitere Anforderungen bleiben im Pflichtenheft. Keine native App/IPA erstellt.
+
+
 ## 2026-12-15 – Konzeptstand (unveröffentlicht)
 - Name, Slogan, Logoentwurf, Farben und Entwicklerkennzeichnung festgelegt.
 - Ersteinrichtung mit Name und manuellem Wetterstandort definiert.
