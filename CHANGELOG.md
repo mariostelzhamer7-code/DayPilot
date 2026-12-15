@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 1.0.3 – 15.12.2026
+- Formular-ID über getAttribute statt der durch ein Eingabefeld namens id überschattbaren Eigenschaft auslesen. Speichern von Einträgen, Projekten, Notizen und Zielen korrigiert.
+- Einträge explizit validieren; Meldungen direkt im Dialog sichtbar. Bei fehlgeschlagener lokaler Speicherung bleibt der Dialog geöffnet und die Änderung wird zurückgenommen.
+- Datums- und Zeitfelder auf kleinen Bildschirmen begrenzt. Cache-Version aktualisiert.
+
 ## 1.0.2 – 15.12.2026
 - Neues von MS freigegebenes, modernes Kalender-Navigationslogo in Dunkelblau, Weiß und Türkis ersetzt Bergsee-Motiv.
 - Aus dem freigegebenen Bild abgeleitete, auf vier Farben reduzierte PNG-Symbole in 192 und 512 Pixeln; Schriftzug separat in der Oberfläche.
