@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 1.2.1 – 15.12.2026
+- Ganztägig-Schalter für Aufgaben, Termine und Routinen; Uhrzeitfelder werden bei Aktivierung ausgeblendet und deaktiviert.
+- Ganztägige Einträge und importierte Geburtstage erscheinen ohne Uhrzeit im Kalender, Tagesplan und PDF. Bestehende Einträge ohne Uhrzeit bleiben kompatibel; freie Zeitfenster werden nicht blockiert.
+
 ## 1.2 – 15.12.2026
 - Jährliche Wiederholung mit Erledigt-Status je Datum, Serienbearbeitung. 29. Februar nur in Schaltjahren.
 - Lokaler ICS-Import einfacher jährlich wiederkehrender ganztägiger Termine und VCF-Geburtstage; Vorschau und Duplikatschutz. Komplexe Regeln, zeitgebundene Termine und nicht unterstützte Karten übersprungen. Keine Live-Synchronisation.
