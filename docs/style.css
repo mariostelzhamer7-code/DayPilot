@@ -6,3 +6,6 @@
 
 /* Mobile Safari: Datum und Zeit dürfen das Dialogfeld nicht verbreitern. */
 .two{grid-template-columns:repeat(2,minmax(0,1fr))}.two>div{min-width:0}input[type=date],input[type=time]{min-width:0;max-width:100%;display:block;-webkit-appearance:none;appearance:none}dialog form{min-width:0}.form-message{padding:10px 12px;margin-top:12px;border:1px solid var(--danger);border-radius:10px;color:var(--danger);overflow-wrap:anywhere}@media(max-width:450px){.two{grid-template-columns:minmax(0,1fr)}}
+
+/* Theme applies immediately to the page and native controls. */
+html.light{background:#eef4fa}html.light body{background:var(--bg);color:var(--text)}html.light input,html.light select,html.light textarea{color-scheme:light}html.light dialog{color-scheme:light}input[type=time],input[type=date]{inline-size:100%;min-inline-size:0;max-inline-size:100%;box-sizing:border-box}input::-webkit-date-and-time-value{min-width:0;margin:0;text-align:center}

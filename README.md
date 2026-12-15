@@ -1,4 +1,4 @@
-# DayPilot – Version 1.0.3
+# DayPilot – Version 1.0.4
 **Dein Tag. Dein Kurs.** · Created by MS
 
 Persönlicher deutschsprachiger Tagesplaner für Apple iPad. Erste Testversion als installierbare PWA im Ordner [docs/](docs/). Keine Codex-Nutzung.

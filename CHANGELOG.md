@@ -1,5 +1,10 @@
 # Änderungsprotokoll
 
+## 1.0.4 – 15.12.2026
+- Hell/Dunkel/System direkt bei Auswahl anwenden und lokal speichern, unabhängig vom Speichern der restlichen Einstellungen.
+- Systemmodus reagiert auf Änderungen der Geräte-Erscheinung; Browser-Themenfarbe wird aktualisiert.
+- Zusätzliche Begrenzung nativer Datums- und Zeitfelder. Cache-Version aktualisiert.
+
 ## 1.0.3 – 15.12.2026
 - Formular-ID über getAttribute statt der durch ein Eingabefeld namens id überschattbaren Eigenschaft auslesen. Speichern von Einträgen, Projekten, Notizen und Zielen korrigiert.
 - Einträge explizit validieren; Meldungen direkt im Dialog sichtbar. Bei fehlgeschlagener lokaler Speicherung bleibt der Dialog geöffnet und die Änderung wird zurückgenommen.
