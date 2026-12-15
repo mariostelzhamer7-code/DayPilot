@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 1.2.2 – 15.12.2026
+- Antippen eines Tages in Monats- und Wochenansicht öffnet sofort eine Tagesliste, gruppiert nach ganztägig, mit Uhrzeit und ohne Uhrzeit. Arbeitszeiten enthalten.
+- Einträge direkt bearbeiten, erledigen oder hinzufügen; Rückkehr zur Tagesliste nach Bearbeiten oder Abbrechen. Keine Änderung gespeicherter Nutzerdaten.
+
 ## 1.2.1 – 15.12.2026
 - Ganztägig-Schalter für Aufgaben, Termine und Routinen; Uhrzeitfelder werden bei Aktivierung ausgeblendet und deaktiviert.
 - Ganztägige Einträge und importierte Geburtstage erscheinen ohne Uhrzeit im Kalender, Tagesplan und PDF. Bestehende Einträge ohne Uhrzeit bleiben kompatibel; freie Zeitfenster werden nicht blockiert.
