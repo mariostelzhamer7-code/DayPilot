@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## 1.3 – 15.12.2026
+- Tägliche Ziele als eigener Bereich auf Heute und Meine Ziele. Wasser-Vorlage, frei definierbare Tagesmengen, Einheiten und Schrittgröße; Abhakziele mit Ziel 1.
+- Fortschritt getrennt nach Datum, automatisch null für neue Tage, vergangene Werte über Datumsauswahl verfügbar. Bearbeiten, Löschen/Papierkorb und Sicherung. Bestehende langfristige Ziele bleiben erhalten.
+
 ## 1.2.2 – 15.12.2026
 - Antippen eines Tages in Monats- und Wochenansicht öffnet sofort eine Tagesliste, gruppiert nach ganztägig, mit Uhrzeit und ohne Uhrzeit. Arbeitszeiten enthalten.
 - Einträge direkt bearbeiten, erledigen oder hinzufügen; Rückkehr zur Tagesliste nach Bearbeiten oder Abbrechen. Keine Änderung gespeicherter Nutzerdaten.

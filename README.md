@@ -1,9 +1,10 @@
-# DayPilot – Version 1.2.2
+# DayPilot – Version 1.3
 **Dein Tag. Dein Kurs.** · Created by MS
 
 Persönlicher deutschsprachiger Tagesplaner für Apple iPad. Erste Testversion als installierbare PWA im Ordner [docs/](docs/). Keine Codex-Nutzung.
 
 ## Enthalten
+Tägliche Ziele auf Heute und unter Meine Ziele: eigene Mengen, Einheiten, Schritte und Abhakziele, Wasser-Vorlage (2 l, 0,25 l je Schritt), Fortschritt pro Datum und Papierkorb. Neue Tage beginnen bei null; ältere Werte bleiben lokal erhalten. 
 Kalendertage öffnen direkt eine Tagesliste mit ganztägigen, zeitgebundenen und übrigen Einträgen; Bearbeiten und Hinzufügen mit Rückkehr zur Liste.
 Ganztägig-Schalter bei Einträgen: Uhrzeiten ausblenden und beim Speichern entfernen; importierte Geburtstage ganztägig. Ganztägige Einträge blockieren freie Zeitfenster nicht.
 Jährliche Wiederholung, lokaler Import einfacher jährlich wiederkehrender ganztägiger ICS-Termine und VCF-Geburtstage mit Duplikatschutz. Keine Live-Synchronisierung. Kategorien umbenennen, Farbe ändern und löschen ohne Eintragsverlust. PDF für Tages-, Wochen- oder Monatsplan lokal erzeugen, öffnen, speichern und auf kompatiblen Geräten teilen.
