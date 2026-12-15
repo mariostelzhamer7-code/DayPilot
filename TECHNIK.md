@@ -16,7 +16,7 @@ Native iPad-App mit Swift und SwiftUI, modulare Feature-Struktur, getrennte UI, 
 
 ## Offene technische Entscheidungen (vor Entwicklung abklären)
 1. Konkrete Ziel-iPads und älteste unterstützte iPadOS-Version; ältere Geräte berücksichtigen, nicht blind eine OS-Version festlegen.
-2. Xcode-Projekt oder Swift-Playgrounds-kompatibles App-Paket bzw. abgestimmter Weg. GitHub und Codex allein erzeugen keine installierbare iPad-App; Build/Signing erfordern geeignete Apple-Toolchain und Installationsweg.
+2. Xcode-Projekt oder Swift-Playgrounds-kompatibles App-Paket bzw. abgestimmter Weg. Die direkte Entwicklung erfolgt mit ChatGPT und GitHub, ohne Codex. GitHub allein erzeugt keine installierbare iPad-App; Build/Signing erfordern geeignete Apple-Toolchain und Installationsweg.
 3. Private Installation/TestFlight/App Store, Apple-Developer-Konto, Team, Bundle-ID, Provisioning, iCloud-/Widget-Entitlements. Keine kostenpflichtigen Builds/Dienste ohne Freigabe.
 4. Zugriff auf tatsächlichen Quellcode/Wettermodul Ferienhaus Marianne; Originalprovider, Lizenz, Limits und Wiederverwendung prüfen.
 5. Version 1.0: konkreter Umfang durch MS freigeben. Alle Anforderungen bleiben im Produkt-Backlog. Lokaler Assistent zuerst empfohlen; externe KI nur separat.
