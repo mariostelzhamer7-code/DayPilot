@@ -1,7 +1,11 @@
+
+## Entwicklungsstand 1.0 (15.12.2026)
+MS hat die Entwicklung der Version 1.0 und einen Homescreen-Installationslink freigegeben. Für den gewünschten Ablauf wie bei Ferienhaus Marianne wird zunächst eine responsive Progressive Web App (PWA) ohne Codex bereitgestellt. Die frühere native SwiftUI-Architektur bleibt ein möglicher späterer Weg und ist für diese PWA nicht die aktuelle Implementierung. Weitergehende Versionsentscheidungen bleiben offen. Keine kostenpflichtigen Dienste oder Änderung der Repository-Sichtbarkeit ohne gesonderte Freigabe.
+
 # Technische Anforderungen – DayPilot
 Stand 15.12.2026 · Konzept, keine Implementierungsfreigabe
 
-## Architekturvorschlag
+## Früherer Architekturvorschlag (native App, nicht aktuelle PWA)
 Native iPad-App mit Swift und SwiftUI, modulare Feature-Struktur, getrennte UI, Domänenlogik, Persistenz und Schnittstellen. Kein Web-App-Ersatz. Systemschrift und adaptive Layouts, keine festen Bildschirmabmessungen. Lokale Datenbank als Grundlage; Core Data als Kandidat bei älteren iPadOS-Versionen, SwiftData nur bei passender Mindestversion. Entscheidung erst nach Hardware-/OS-Prüfung. Keine unnötigen Drittanbieter-Abhängigkeiten.
 - Datenmodell: Profil/Einstellungen, Kategorien, Aufgaben, Kalenderereignisse, Wiederholungsregeln und Instanzen, Routinen, Ziele, Projekte/Meilensteine, Notizen, Einkaufslisten, Arbeitszeitsitzungen/Pausen, Anhänge, Tagesvorlagen, Abwesenheiten, Erinnerungen, Papierkorb, Wettercache und Dashboard-Konfiguration.
 - Stabile IDs, eindeutige Herkunft externer Einträge, Referenzen statt doppelter Datensätze, Erstellungs-/Änderungszeit, Status, gegebenenfalls Löschmarkierung. Zeitpunkte und lokale Kalenderdaten (insbesondere ganztägige und wiederkehrende Einträge) getrennt korrekt modellieren. Migrationen und Wiederherstellung testen.
@@ -14,7 +18,7 @@ Native iPad-App mit Swift und SwiftUI, modulare Feature-Struktur, getrennte UI, 
 - Datenschutz: Zugriff nur im benötigten Umfang, lokale Authentifizierung ersetzt keine Datenverschlüsselungszusage; Schutz bei App-Wechsel und Widgets prüfen.
 - UI: einfache sechs Hauptbereiche, globales Plus/Suche, Dark/Light/System, Accessibility, Dynamic Type, VoiceOver, Tastatur-/Touch-Bedienung, erkennbare Alternativen zu Gesten. Sichere Ränder, Scrollen bei wenig Platz, kein Abschneiden. Optional Bildschirm wach halten nur im Vordergrund.
 
-## Offene technische Entscheidungen (vor Entwicklung abklären)
+## Offene Entscheidungen für weitere Entwicklung
 1. Konkrete Ziel-iPads und älteste unterstützte iPadOS-Version; ältere Geräte berücksichtigen, nicht blind eine OS-Version festlegen.
 2. Xcode-Projekt oder Swift-Playgrounds-kompatibles App-Paket bzw. abgestimmter Weg. Die direkte Entwicklung erfolgt mit ChatGPT und GitHub, ohne Codex. GitHub allein erzeugt keine installierbare iPad-App; Build/Signing erfordern geeignete Apple-Toolchain und Installationsweg.
 3. Private Installation/TestFlight/App Store, Apple-Developer-Konto, Team, Bundle-ID, Provisioning, iCloud-/Widget-Entitlements. Keine kostenpflichtigen Builds/Dienste ohne Freigabe.
