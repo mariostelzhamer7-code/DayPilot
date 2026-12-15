@@ -1,0 +1,20 @@
+{
+  "name": "DayPilot – Dein Tag. Dein Kurs.",
+  "short_name": "DayPilot",
+  "description": "Persönlicher Tagesplaner · Created by MS",
+  "lang": "de",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07172c",
+  "theme_color": "#07172c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
