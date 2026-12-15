@@ -1,0 +1,65 @@
+# DayPilot – Pflichtenheft
+Stand: 15.12.2026 · Konzeptphase · Created by MS
+
+## 1. Ziel und verbindliche Leitlinien
+DayPilot – Dein Tag. Dein Kurs. Persönlicher, deutschsprachiger Tagesplaner für Apple iPad. Private Nutzung steht im Vordergrund; keine Werbung, kein separates Pflichtkonto. Einfache, übersichtliche Bedienung trotz großem Funktionsumfang. Große lesbare Schrift und Touchflächen, möglichst zwei bis drei Berührungen zu häufigen Aktionen, Zusatzfelder erst bei Bedarf, keine verschachtelten Menüs. Hoch- und Querformat, adaptive Layouts auch auf kleinen/älteren iPads, keine abgeschnittenen Inhalte. Offline nutzbarer Kern, automatische Speicherung, kein Datenverlust bei Updates. Keine Demo-Daten in der ausgelieferten App. Aktuell nur Dokumentation; Programmierung und Build erst nach ausdrücklicher Freigabe durch MS.
+
+## 2. Identität und Ersteinrichtung
+- Name DayPilot; Slogan „Dein Tag. Dein Kurs.“; Urheber-/Entwicklerkennzeichnung exakt „Created by MS“ auf Willkommensseite, dezent im Hauptmenü und in App-Informationen.
+- Freigegebenes Logo: dritte und letzte Bildversion mit Bergsee, Sonnenaufgang, leuchtendem Kompass, DayPilot-Schriftzug, Slogan und drei kleinen Symbolen. Keine Neugestaltung ohne Freigabe. Originaldatei unter Assets/DayPilot-Logo.png vorgesehen; Uploadstatus siehe README.
+- Vorgeschlagene Farbwerte: Mitternachtsblau #07172C, Dunkelblau #112B46, Cyan #24C8FF, Weiß, Grün #35D399 für Erfolg. SF Pro/Systemschrift; moderne, dezente Animationen; Hell/Dunkel/System.
+- Erster Start: Logo, Begrüßung, Namenseingabe (Vorname), manuell einstellbarer Wetterstandort (Ort/PLZ, bei Mehrdeutigkeit Auswahl), „Los geht's“. Name und Ort lokal dauerhaft speichern, jederzeit änderbar. Keine GPS-Freigabe oder Registrierung erforderlich; Berechtigungen erst kontextbezogen erfragen. Bei späterem Start direkt Dashboard. Zeitabhängige persönliche Begrüßung; genaue Uhrgrenzen konfigurierbare Umsetzungsvorschläge, nicht verbindlich.
+
+## 3. Navigation und Dashboard
+Vorgeschlagene sechs Hauptbereiche: Heute (Dashboard, Tagesplan, Rückblicke/Statistik), Kalender, Aufgaben (inkl. Schnellablage/Einkaufslisten), Projekte (inkl. Arbeitszeit), Meine Ziele (inkl. Routinen), Notizen. Assistent, Suche, Einstellungen und globales Plus schnell erreichbar. Adaptive Seitenleiste im Querformat, einklappbar im Hochformat; endgültiges Layout vor Implementierung prüfen. Das Dashboard ist Startseite: Begrüßung, Datum, laufende Uhr (optional groß), Wetter, heutiger Tagesplan, nächster Termin mit Uhrzeit, Fortschritt; zusätzlich optional offene Aufgaben, Projektfortschritt, Routinen, Ziele, Geburtstage/Ereignisse, Arbeitszeit, Schnellablage, Assistent. Karten individuell ein-/ausblenden und per Drag & Drop umordnen; Einstellung speichern. Standardansicht bewusst reduziert. Karten öffnen passende Detailansicht.
+Fortschritt = erledigte geplante Aufgaben/Routinen geteilt durch deren Gesamtzahl; feste Termine nicht als abhakbare Aufgaben zählen, keine irreführenden 100 % bei leerem Tag. Einträge nur einmal erfassen; zugehörige Ansichten und Auswertungen automatisch aktualisieren.
+
+## 4. Wetter
+Wie in der bestehenden Ferienhaus Marianne App: aktueller Zustand, Temperatur, passende Symbole, Höchst-/Tiefsttemperatur, mehrtägige Vorhersage, automatische Aktualisierung. Wetterstandort manuell in Ersteinrichtung und Einstellungen, keine GPS-Pflicht. Ortsauflösung mit Auswahl und verständlichen Fehlern; Standort dauerhaft speichern. Offline zuletzt erfolgreich geladene Daten samt Zeitpunkt und Hinweis auf veraltete Daten anzeigen; ohne Cache ehrlicher Leerzustand. Beim Ortswechsel keinen alten Ort als neuen ausgeben. Bestehende Wetter-Schnittstelle erst anhand des tatsächlichen Marianne-Quellcodes prüfen und nach Möglichkeit übernehmen; Provider/API nicht als bekannt voraussetzen und keine API-Schlüssel committen. Kein kostenpflichtiger Anbieter ohne Freigabe.
+
+## 5. Tagesplanung
+- Zeitachse mit Datum, Tageswechsel, Start/Ende, geschätzter Dauer und Kategorie. Ganztägige Aufgaben (Datum ohne Uhrzeit), unplanmäßige Aufgaben in Schnellablage. Termine (fix), Aufgaben (flexibel, abhakbar), Routinen (wiederkehrend) unterscheiden. Aktuellen Zeitabschnitt hervorheben.
+- Aufgaben via Drag & Drop verschieben, alternativ über zugängliche Bearbeitungsaktion; Dauer ändern, auf andere Tage übertragen, abhaken und wieder öffnen. Unerledigte Aufgaben am Tagesende auf Wunsch übertragen, nicht ungefragt. Vergangene Tagespläne und Erledigungszustände erhalten.
+- Freie Zeitfenster anhand Tagesgrenzen und belegter Zeiten bestimmen, Überschneidungen transparent anzeigen. Ganztägige Einträge blockieren nicht automatisch den ganzen Tag; Abwesenheiten und feste Zeitblöcke berücksichtigen.
+- Tagesvorlagen für Arbeitstag, Wochenende, Urlaub individuell erstellen/anwenden; Vorschau und Bestätigung, keine Duplikate bei erneutem Anwenden.
+- Schnell hinzufügen: Titel genügt für Aufgabe/Notiz; Datum/Startzeit/Dauer, Kategorie, Priorität und Notizen optional; Termin benötigt Datum sowie Uhrzeit oder Ganztagsstatus; Routine benötigt Rhythmus. Ohne Datum in Schnellablage, mit Datum ohne Uhrzeit ganztägig.
+- Antippen Details, lang drücken Schnellmenü, Wischaktionen und sichtbare Alternativen, Rückgängig nach Verschieben/Löschen. Keine unbemerkten Änderungen.
+
+## 6. Kalender, Ereignisse und Abwesenheiten
+Tages-, Wochen-, Monats-, Jahresansicht, Kalenderwochen (vorgeschlagen ISO 8601), Wochenbeginn Montag als Vorschlag, optional Sonntag. Termine anlegen/bearbeiten/verschieben/löschen, ganztägig/mehrtägig, farblich nach Kategorie, wiederkehrend, Überschneidungswarnung. Österreichische Feiertage, Geburtstage, Jahrestage und persönliche Ereignisse; Countdown und konfigurierbare Erinnerung. Geburtstagsimport aus Apple-Kontakten mit Freigabe, ohne Duplikate, fehlende Geburtsjahre tolerieren. Abwesenheiten Urlaub/Krankenstand/freie Tage als Kalenderblöcke; Urlaubsmodus kann ausgewählte Routinen und wiederkehrende Aufgaben im Zeitraum pausieren, danach normal fortführen, Historie erhalten.
+Apple-Kalender freiwillig per EventKit: auswählbare Kalender, Herkunft kennzeichnen, lesen und in beschreibbaren Kalendern bearbeiten nach Freigabe. Keine Duplikate bei Synchronisation; externe Löschungen/Änderungen und fehlende Rechte behandeln. Kein Schreibzugriff ohne ausdrückliche Nutzeraktion. Ohne Freigabe eigenständiger lokaler Kalender.
+ICS-Dateiimport mit Vorschau, Zeitzonen, Ganztagsdaten, Wiederholungen und Duplikaterkennung (UID/Occurrence); nicht unterstützte Eigenschaften melden, keine stillen Datenverluste. Import wiederholbar ohne Dubletten.
+
+## 7. Aufgaben und Schnellablage
+Eigene Kategorien, Farben/Symbole; Prioritäten niedrig/normal/hoch/dringend; Titel, optionale Terminierung, Dauer, Notizen, Datei-/Fotoanhänge (lokale Kopie, Löschen/Export geregelt); Aufgaben an Projekte/Ziele verknüpfen; Einträge duplizieren (neue ID, Status zurücksetzen, Kopierumfang transparent). Wiederholung täglich, werktags, Wochenende, wöchentlich, zweiwöchentlich, monatlich, jährlich, benutzerdefiniert; einzelne Instanz oder Serie ab jetzt bearbeiten; Datum/Zeitzone berücksichtigen. Einkaufslisten mit abhaktauglichen Positionen. Schnellablage für Gedanken und Aufgaben, später zuordnen/planen. Globale Suche über Termine, Aufgaben, Projekte und Notizen; Ergebnisse öffnen Originale. Papierkorb und Rückgängig-Funktion.
+
+## 8. Projekte
+Projekte erstellen, Beschreibung, Aufgaben, Fortschritt, Meilensteine, Ideensammlung, Notizen und Arbeitszeit. Fortschritt aus erledigten Projektaufgaben, leere Projekte neutral anzeigen. Archivieren/wiederherstellen; archivierte Projekte bleiben in historischen Statistiken. Projekt duplizieren mit neuer ID und eindeutiger Kopierauswahl; keine alten Zeiten oder Erledigungen als neue Leistungen übernehmen.
+
+## 9. Routinen und Ziele
+Tägliche und nach Wochentagen/Intervall wiederkehrende Routinen mit Abhakstatus pro Instanz, Gewohnheitstracker, Erfüllungsquote, Wochenverlauf und Serien; Pausen durch Urlaubsmodus berücksichtigen, nicht als Misserfolg zählen. Tages-, Wochen-, Monats-, Jahres- und langfristige Ziele; Beschreibung, Zielzeitraum, Fortschritt manuell oder über verknüpfte Aufgaben/Projekte, Zwischenziele nach Bedarf. Historie erhalten.
+
+## 10. Arbeitszeit, Statistik und Rückblick
+Arbeitszeit starten/pausieren/beenden, manuell erfassen und korrigieren, optional projektbezogen; laufenden Timer über App-Neustart erhalten, Zeit anhand gespeicherter Zeitpunkte statt Hintergrund-Dauerschleife berechnen; Pausen abziehen, Überschneidungen prüfen. Summen heute/Woche/Monat/Jahr, PDF und Druck. Auswertungen: Aufgabenquote, erledigte Aufgaben, Arbeitszeit, Projekte, Routinen, erreichte Ziele; Filter nach Zeitraum/Kategorie/Projekt, verständliche Diagramme. Morgenübersicht beim ersten Öffnen des Tages (Wetter, Termine, wichtige Aufgaben, freie Zeiten, Ziele, Geburtstage), abschaltbar. Abendplanung/Tagesrückblick (erledigt/offen, Arbeitsstunden, Routinen, Ziele, persönliche Bewertung/Notiz, morgen planen), abschaltbar. Jahresrückblick mit Projekten, Zielen, Arbeitsstunden. Keine erfundenen Statistiken.
+
+## 11. Notizen
+Persönliches Notizbuch: erstellen, bearbeiten, löschen, durchsuchen, sortieren, eigene Ordner; Verknüpfung zu Aufgaben/Projekten. Kein Apple-Pencil-Spezialmodus oder Sprachfunktion Bestandteil der bestätigten Auswahl.
+
+## 12. Erinnerungen und Ruhezeiten
+Lokale iPad-Benachrichtigungen (kein eigener Push-Server nötig) für Termine, Aufgaben, Routinen, Geburtstage/Jahrestage, Morgen- und Abendübersicht. Pro Typ und Eintrag konfigurierbar, Vorlaufzeit (z. B. 5/10/15/30/60/120 Minuten), Uhrzeiten, Ein/Aus. Berechtigung erst sinnvoll anfragen, Ablehnung respektieren. Ruhezeiten individuell festlegen, auch über Mitternacht; nicht zustellbare Erinnerungen transparent behandeln, keine ungefragte Umgehung. Änderungen/Löschungen/Urlaubsmodus aktualisieren geplante Erinnerungen. Keine doppelten Apple-Kalender-Erinnerungen. Antippen öffnet passenden Eintrag. Betriebssystemgrenzen beachten; keine garantierten Hintergrund-Ausführungen behaupten. Morgen-/Abendbenachrichtigungen optional; aktuelle Zusammenfassung in der App.
+
+## 13. DayPilot-Assistent
+Automatische Tagesplanung, Optimierung, Überlastungserkennung, morgendliche Zusammenfassung, intelligente Aufgabenvorschläge. Zunächst lokale regelbasierte Logik als technischer Vorschlag: feste Termine und Abwesenheiten schützen; Tagesgrenzen, Pausen, Prioritäten, Dauer, offene Projekte und verfügbare Zeit berücksichtigen; ungeplante Aufgaben bei fehlender Kapazität begründet offen lassen. Vorher/Nachher-Vorschau; Vorschläge einzeln oder gesammelt bestätigen/ablehnen; keine Änderung ohne Zustimmung. Offline verfügbar. Externe KI nur nach gesonderter Freigabe hinsichtlich Anbieter, Datenschutz und Kosten.
+
+## 14. System, Datenschutz und Export
+- Offline vollständig nutzbarer Kern; iCloud-Synchronisation optional, Ausfälle und Konflikte ohne stille Datenverluste behandeln. Keine Pflicht für iCloud.
+- Manuelle vollständige Datensicherung (Daten und Anhänge) in Dateien lokal/iCloud Drive; versioniertes Backupformat, Validierung, Vorschau und Bestätigung vor Wiederherstellung; vorher Sicherung des aktuellen Stands. Synchronisation nicht mit Backup verwechseln.
+- Verlauf/Papierkorb: Wiederherstellung gelöschter lokaler Einträge, vergangene Tagespläne erhalten, 30 Tage Papierkorb als bisheriger Umsetzungsvorschlag; endgültig löschen nach Bestätigung. Externe Kalenderdaten nicht ohne Prüfung wie lokale Daten behandeln.
+- PDF-Export, Druckvorschau und AirPrint/systemweiter Druck für Tages-, Wochen-, Monatspläne und Arbeitszeiten; verständliche Seitenumbrüche, Datum, Created by MS dezent; Teilen/Speichern.
+- Optionaler biometrischer App-Schutz Face ID/Touch ID über Systemauthentifizierung; Verhalten bei Nichtverfügbarkeit/Abbruch definieren; keine Speicherung biometrischer Daten. Widgets sollen gesperrte private Inhalte nicht ungewollt offenlegen.
+- Homescreen-Widgets klein/mittel/groß: heute, nächster Termin, Fortschritt; Tap öffnet App, Aktualisierung gemäß iPadOS.
+- Daueranzeige optional solange App im Vordergrund, ansonsten Systemverhalten wiederherstellen.
+- Einstellungen: Name, Wetterstandort, Anzeige, Dashboard, Tagesgrenzen, Wochenbeginn, Kalender, Kategorien, Erinnerungen/Ruhezeiten, Urlaubsmodus, iCloud, Backup, Datenschutz, Assistent, App-Version/Changelog.
+
+## 15. Abnahme und offene Entscheidungen
+Alle bestätigten Hauptfunktionen und 14 + 11 Ergänzungen sind Zielumfang, nicht automatisch Zusage für Version 1.0. Nicht ausdrücklich gewählte Zusätze (z. B. Top 3, separate Dokumentenablage, Fokusmodus, Sprachsteuerung, Favoriten) nicht eigenmächtig ergänzen. Technische Empfehlungen siehe TECHNIK.md. Offen: konkretes Mindest-iPadOS/älteste Hardware, Entwicklungs-/Installationsweg, Umfang der ersten Version, echte Marianne-Wetterimplementierung, endgültige Oberfläche, Apple-Developer-/Signing-Voraussetzungen. Keine kostenpflichtigen Dienste aktivieren oder App veröffentlichen ohne Freigabe. Test- und Abnahmekriterien stehen in TECHNIK.md.
