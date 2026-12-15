@@ -1,4 +1,2 @@
 # DayPilot-Ressourcen
-Hier wird das von MS freigegebene Original-Logo als DayPilot-Logo.png abgelegt. Das Original zeigt Bergsee und Sonnenaufgang, einen leuchtenden Kompass, DayPilot-Schriftzug, „Dein Tag. Dein Kurs.“ und drei kleine Symbole. Es handelt sich um die dritte freigegebene Logo-Version, nicht um die beiden vorherigen Kalenderlogos.
-
-Status: Originalbild vorhanden im Chat, Binärdatei noch nicht ins Repository übertragen. Keine Platzhaltergrafik oder Neuerstellung verwenden. Für spätere App-Icon-Assets gegebenenfalls technisch passende Varianten aus dem Original nach Freigabe ableiten.
+Freigegebenes Logo: dritte Logo-Version mit Bergsee, Sonnenaufgang und leuchtendem Kompass. Eine verkleinerte, komprimierte Fassung (192×192, JPEG) des Originalmotivs liegt in [docs/daypilot-logo.jpg](../docs/daypilot-logo.jpg) und wird in Version 1.0.1 für das Menü, die Willkommensseite und das Homescreen-Icon verwendet. Keine grafische Neugestaltung. Die hochauflösende Original-PNG-Datei ist noch nicht im Repository.
