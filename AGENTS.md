@@ -5,8 +5,8 @@ Projekt: DayPilot – Dein Tag. Dein Kurs. · Created by MS
 ## Entwicklungsweg
 Direkte Zusammenarbeit mit MS in ChatGPT und über GitHub, ohne Codex. Keine Weitergabe an Codex oder Voraussetzung einer Codex-Umgebung.
 
-## Aktueller Status: Konzeptphase
-MS hat bisher ausschließlich die Erstellung der Projektdokumentation freigegeben. **Keine Programmierung, kein Build, keine Tests mit Build, keine CI-Workflows oder Veröffentlichung**, solange MS nicht ausdrücklich die jeweilige Entwicklungsphase freigibt. Schreibzugriff auf das Repository ist keine automatische Entwicklungsfreigabe.
+## Aktueller Status: Version 1.0 freigegeben
+MS hat die Programmierung und Vorbereitung eines Homescreen-Links für Version 1.0 freigegeben. Weitere Versionen und kostenpflichtige Dienste sowie Repository-Sichtbarkeitsänderungen benötigen gesonderte Freigabe. Schreibzugriff allein erlaubt keine zusätzlichen Maßnahmen.
 
 ## Vor jeder Arbeit
 - README.md, PFLICHTENHEFT.md, TECHNIK.md, ENTWICKLUNGSAUFTRAG.md und CHANGELOG.md lesen.
@@ -22,3 +22,6 @@ MS hat bisher ausschließlich die Erstellung der Projektdokumentation freigegebe
 - Zuerst Architektur/Kompatibilität/Installationsweg und Etappenumfang bestätigen. Funktionsfähige Einträge statt Attrappen; echte Einschränkungen offen kommunizieren.
 - Tests und Prüfergebnisse nachvollziehbar dokumentieren. Nicht behaupten, Xcode/iPad-Build sei erfolgreich, wenn Toolchain oder Gerät fehlen.
 - README, CHANGELOG und Anforderungsstatus bei relevanten Änderungen aktualisieren. Änderungen, offene Punkte, Risiken und Testgrenzen berichten. Versionen erst nach Freigabe kennzeichnen.
+
+## Entwicklungsstand 1.0 (15.12.2026)
+MS hat die Entwicklung der Version 1.0 und einen Homescreen-Installationslink freigegeben. Für den gewünschten Ablauf wie bei Ferienhaus Marianne wird zunächst eine responsive Progressive Web App (PWA) ohne Codex bereitgestellt. Die frühere native SwiftUI-Architektur bleibt ein möglicher späterer Weg und ist für diese PWA nicht die aktuelle Implementierung. Weitergehende Versionsentscheidungen bleiben offen. Keine kostenpflichtigen Dienste oder Änderung der Repository-Sichtbarkeit ohne gesonderte Freigabe.
